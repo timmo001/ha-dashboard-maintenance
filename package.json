@@ -26,7 +26,7 @@
     "@timmo001/oxlint-rules": "0.7.1",
     "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "rolldown": "1.4.0",
     "simple-git-hooks": "2.14.0",
     "typescript": "7.0.2"
