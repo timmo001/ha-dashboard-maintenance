@@ -1,5 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "enabled": false,
-  "extends": ["github>timmo001/renovate-config"]
+  "extends": ["github>timmo001/renovate-config"],
+  "packageRules": [
+    {
+      "description": "oxlint 1.97.0 crashes the padding rule in @timmo001/oxlint-rules on files with declare module or declare global (its AST leaves TSModuleDeclaration.attributes undefined). Hold until a later oxlint release fixes it.",
+      "matchPackageNames": ["oxlint", "@oxlint/plugins"],
+      "allowedVersions": "<=1.96.0"
+    }
+  ]
 }
