@@ -11,7 +11,7 @@ uv = "0.13.15"
 python = "3.15.2"
 "pipx:yamllint" = "1.38.0"
 "npm:markdownlint-cli2" = "0.24.2"
-actionlint = "1.7.12"
+jactionlint = "2.7.2"
 shellcheck = "0.12.0"
 
 [tasks.install]
