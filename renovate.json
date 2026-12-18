@@ -7,6 +7,11 @@
       "description": "oxlint 1.97.0 crashes the padding rule in @timmo001/oxlint-rules on files with declare module or declare global (its AST leaves TSModuleDeclaration.attributes undefined). Hold until a later oxlint release fixes it.",
       "matchPackageNames": ["oxlint", "@oxlint/plugins"],
       "allowedVersions": "<=1.96.0"
+    },
+    {
+      "description": "jactionlint 3.0.0 is the project renamed to arbitre, which mise can't verify under the jactionlint name. Hold on 2.x until the move to arbitre.",
+      "matchPackageNames": ["jactionlint", "jdx/jactionlint"],
+      "allowedVersions": "<3"
     }
   ]
 }
