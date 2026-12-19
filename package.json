@@ -29,6 +29,6 @@
     "prettier": "3.10.3",
     "rolldown": "1.5.1",
     "simple-git-hooks": "2.14.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
