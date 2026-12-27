@@ -4,7 +4,7 @@ min_version = "2025.1.0"
 node = "26.15.1"
 pnpm = "12.31.0"
 # The linters the shared hk pre-push hook runs, matching CI.
-hk = "2.18.0"
+hk = "2.19.0"
 pkl = "0.33.2"
 uv = "0.14.0"
 # yamllint's PyYAML has no wheels for newer Pythons, and mise won't build it from source.
