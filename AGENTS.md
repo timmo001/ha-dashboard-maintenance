@@ -1,7 +1,7 @@
 # AGENTS.md
 
 This repository contains the `dashboard-maintenance` frontend bundle for a Home Assistant Lovelace strategy.
-It is distributed as a HACS `Dashboard` repository, not as a custom integration.
+It is distributed as a Marketplace `Dashboard` repository, not as a custom integration.
 
 ## Scope
 
@@ -65,7 +65,7 @@ node --check dist/ha-dashboard-maintenance.js
 pnpm publish-to-local
 ```
 
-The publish script copies the built bundle to a `/config/www/...` target and prints the Lovelace resource URL to register.
+The publish script copies the built bundle to a `/config/www/...` target and prints the dashboard resource URL to register.
 
 ## Test guidance
 
@@ -82,7 +82,7 @@ If you add tests later, prefer this structure:
 1. Make code changes
 2. Run `pnpm run build` after every change
 3. Run `node --check dist/ha-dashboard-maintenance.js`
-4. Validate the bundle in Home Assistant with a registered Lovelace resource
+4. Validate the bundle in Home Assistant with a registered dashboard resource
 
 ## Frontend TypeScript style guidelines
 
@@ -95,7 +95,7 @@ If you add tests later, prefer this structure:
 
 ### Imports and dependencies
 
-- Bundle the frontend as a single ES module that Home Assistant can load as a Lovelace resource
+- Bundle the frontend as a single ES module that Home Assistant can load as a dashboard resource
 - Keep dependencies small and only add packages needed for strategy generation or editors
 - Do not edit generated build output directly
 

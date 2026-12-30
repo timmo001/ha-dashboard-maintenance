@@ -105,18 +105,18 @@ print_resource_setup() {
     resource_url="/local/${PUBLISH_PATH#/config/www/}/${BUNDLE_NAME}"
     resource_url="${resource_url//\/\//\/}"
 
-    print_section "Lovelace resource"
+    print_section "Dashboard resource"
     printf 'Add this resource in Home Assistant:\n\n' >&2
     printf '  URL:  %s%s%s\n' "${ANSI_BOLD}" "${resource_url}" "${ANSI_RESET}" >&2
     printf '  Type: %smodule%s\n\n' "${ANSI_BOLD}" "${ANSI_RESET}" >&2
     printf 'Settings -> Dashboards -> three dots menu -> Resources\n\n' >&2
-    printf 'Then reload Lovelace resources or refresh the browser.\n' >&2
+    printf 'Then reload the dashboard resources or refresh the browser.\n' >&2
     return 0
   fi
 
-  print_section "Lovelace resource"
+  print_section "Dashboard resource"
   print_warning "Published ${BUNDLE_NAME}, but could not derive a /local URL from ${PUBLISH_PATH}."
-  printf 'Make sure the file is reachable from Home Assistant and add it as a Lovelace %smodule%s resource.\n' "${ANSI_BOLD}" "${ANSI_RESET}" >&2
+  printf 'Make sure the file is reachable from Home Assistant and add it as a dashboard %smodule%s resource.\n' "${ANSI_BOLD}" "${ANSI_RESET}" >&2
 }
 
 ensure_target_dir() {

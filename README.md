@@ -85,19 +85,15 @@ Shows entities whose state has not been updated within a configurable time windo
 
 <!-- ha-marketplace:exclude-start -->
 
-## Install with HACS
+## Install from the Marketplace
 
 [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=timmo001&repository=ha-dashboard-maintenance&category=plugin)
 
-1. Open the button above, or search for `Dashboard Maintenance` in HACS.
-2. Install it from HACS.
-3. Open `Settings -> Dashboards -> three dots menu -> Resources`.
-4. Add this Lovelace resource:
+1. Open the repository in the Marketplace with the button above, or search for **Dashboard Maintenance** in the Marketplace
+2. Select **Install**
+3. Reload your browser
 
-   - URL: `/hacsfiles/ha-dashboard-maintenance/ha-dashboard-maintenance.js`
-   - Type: `module`
-
-5. Reload Lovelace resources or refresh Home Assistant.
+The Marketplace adds the dashboard resource for you.
 
 ## Local development setup
 
@@ -113,17 +109,16 @@ If you run Home Assistant OS or Supervised, you can use the SSH app:
 4. Optionally set `PUBLISH_PORT` if your SSH service is not on port `22`.
 5. Run `pnpm publish-to-local`.
 6. Open `Settings -> Dashboards -> three dots menu -> Resources`.
-7. Add this Lovelace resource:
+7. Add this dashboard resource:
 
    - URL: `/local/community/ha-dashboard-maintenance/ha-dashboard-maintenance.js`
    - Type: `module`
 
-8. Reload Lovelace resources or refresh Home Assistant.
+8. Reload the dashboard resources or refresh Home Assistant.
 
 ## Strategy usage checklist
 
-- Register the resource before trying to use `custom:maintenance`.
-- Use the HACS `/hacsfiles/...` URL for installed releases.
+- The Marketplace registers the resource for you. If you set your dashboard resources in YAML, add `/hacsfiles/ha-dashboard-maintenance/ha-dashboard-maintenance.js` yourself before using `custom:maintenance`.
 - Use the `/local/...` URL for the default local publish flow.
 - Set the resource type to `module`.
 
@@ -281,7 +276,7 @@ pnpm run check
 
 ## Release layout
 
-- HACS release asset: `ha-dashboard-maintenance.js`
+- Marketplace release asset: `ha-dashboard-maintenance.js`
 - Local build output: `dist/ha-dashboard-maintenance.js`
 - Local publish target: `/config/www/community/ha-dashboard-maintenance/ha-dashboard-maintenance.js`
 - Recommended local dev resource URL: `/local/community/ha-dashboard-maintenance/ha-dashboard-maintenance.js`
