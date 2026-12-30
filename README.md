@@ -118,8 +118,8 @@ If you run Home Assistant OS or Supervised, you can use the SSH app:
 
 ## Strategy usage checklist
 
-- The Marketplace registers the resource for you. If you set your dashboard resources in YAML, add `/hacsfiles/ha-dashboard-maintenance/ha-dashboard-maintenance.js` yourself before using `custom:maintenance`.
-- Use the `/local/...` URL for the default local publish flow.
+- The Marketplace registers the resource for you. If you set your dashboard resources in YAML, add `/local/community/ha-dashboard-maintenance/ha-dashboard-maintenance.js` yourself before using `custom:maintenance`.
+- The default local publish flow uses the same URL.
 - Set the resource type to `module`.
 
 <!-- ha-marketplace:exclude-end -->
@@ -259,7 +259,7 @@ strategy:
 - It does not appear in the new dashboard template picker, because that picker is currently limited to built-in strategies.
 - It does not modify the Home overview, quick search, or other built-in system dashboard navigation.
 - It only includes devices with numeric battery percentage sensors. Binary low-battery entities are intentionally skipped.
-- The strategy will not load until the Lovelace resource is registered.
+- The strategy will not load until the dashboard resource is registered.
 
 <!-- ha-marketplace:exclude-start -->
 
