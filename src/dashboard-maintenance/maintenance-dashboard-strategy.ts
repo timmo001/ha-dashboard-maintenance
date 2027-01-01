@@ -1,6 +1,7 @@
 import { ReactiveElement } from "lit";
 import { customElement } from "lit/decorators.js";
 import "./editor";
+import { loadForm } from "./load-form";
 import { setupLocalize, type LocalizeFunc } from "./localize";
 import { getMaintenanceAreas } from "./maintenance-data";
 import { buildBatteryAreaShowMorePath } from "./maintenance-battery-sections";
@@ -367,6 +368,8 @@ class MaintenanceDashboardStrategy extends ReactiveElement {
   }
 
   public static async getConfigElement(): Promise<HTMLElement> {
+    await loadForm();
+
     return document.createElement("dashboard-maintenance-strategy-editor");
   }
 }
