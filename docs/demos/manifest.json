@@ -1,0 +1,22 @@
+{
+  "demos": {
+    "maintenance-dashboard": {
+      "src": "https://files.timmo.dev/public/demos/ha-dashboard-maintenance/maintenance-dashboard-47b82220cc83.mp4",
+      "poster": "https://files.timmo.dev/public/demos/ha-dashboard-maintenance/maintenance-dashboard-47b82220cc83.webp",
+      "captions": "https://files.timmo.dev/public/demos/ha-dashboard-maintenance/maintenance-dashboard-47b82220cc83.vtt",
+      "width": 1920,
+      "height": 1080,
+      "title": "Maintenance Dashboard",
+      "transcript": "- The Summary tab shows what needs looking after\n- Batteries under 30% come first\n- The vacuum is low but charging, so it is left off that list\n- Every battery is also listed by room\n- Updates shows what is ready to install\n- Availability shows devices that cannot be reached\n- Summary keeps it all in one place",
+      "length": 32.3,
+      "size": 1089483,
+      "made": "2027-01-02T18:34:23.780Z",
+      "hash": {
+        "demo": "fb668d9100df",
+        "make": "e0299eaf51e0",
+        "watch": "0f0e369227a6"
+      },
+      "crossorigin": "anonymous"
+    }
+  }
+}

@@ -2,6 +2,8 @@
 
 Custom Lovelace dashboard, view and section strategies for Home Assistant maintenance dashboards.
 
+[![Demo video of the dashboard: low batteries, updates ready to install and devices that cannot be reached](https://files.timmo.dev/public/demos/ha-dashboard-maintenance/maintenance-dashboard-47b82220cc83.webp)](https://files.timmo.dev/public/demos/ha-dashboard-maintenance/maintenance-dashboard-47b82220cc83.mp4)
+
 ## What it adds
 
 - `custom:maintenance` dashboard strategy for full dashboards

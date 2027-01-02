@@ -1,0 +1,34 @@
+# The full clip, from the take of `scripts/demos/take.sh clip`. DEMO_TAKES
+# names the folder it's in. No end card.
+title: Maintenance Dashboard
+source: recording
+tagline: Low batteries, updates and offline devices
+note: Made-up home
+recording:
+  make: scripts/demos/maintenance-dashboard.mjs
+steps:
+  - id: summary
+    caption: The Summary tab shows what needs looking after
+  - id: batteries
+    caption: Batteries under 30% come first
+  - id: vacuum
+    caption: The vacuum is low but charging, so it is left off that list
+  - id: rooms
+    caption: Every battery is also listed by room
+  - id: updates
+    caption: Updates shows what is ready to install
+  - id: availability
+    caption: Availability shows devices that cannot be reached
+  - id: back
+    caption: Summary keeps it all in one place
+poster: batteries
+watch:
+  - scripts/demos/home/home.py
+  - scripts/demos/home/setup.mjs
+  - scripts/demos/home/api.mjs
+  - scripts/demos/home/configuration.yaml
+  - scripts/demos/home/custom_components
+  - scripts/demos/lib.mjs
+  - scripts/demos/record.mjs
+  - scripts/demos/cards.mjs
+  - scripts/demos/sizes.mjs

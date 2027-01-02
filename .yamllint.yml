@@ -13,6 +13,10 @@ rules:
   document-start:
     present: true
     level: error
+    # docs/demos/manifest.json records a hash of each demo file, so adding a
+    # marker would mark the published clip as out of date.
+    ignore: |
+      docs/demos/*.demo.yml
   line-length: disable
   truthy:
     check-keys: false

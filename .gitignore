@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 node_modules/
 .env
+docs/demos/.out/
 dist/
 www/
 .DS_Store
