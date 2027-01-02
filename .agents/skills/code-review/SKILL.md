@@ -8,7 +8,7 @@ description: Review a pull request, branch, work-in-progress changes, or diff fo
 
 Load `changeset-scope` first, then `effect` for Effect code or `effect-principles` for other code and independently matching specialist skills. Report only problems introduced or worsened by the changeset.
 
-With Upkeep, queue the matching automation for a review sweep across repositories or a routine catch-up: find it with `upkeep_automations_list({ enabled: true })` (ID, title or tags), then use `upkeep_runs_queue` (`fired: { _tag: "ByHand", by: "session" }`, no `repo` for every repository) or `upkeep run <id>`, and check for `Queued`, `Merged`, `Deferred` or `Refused`. Review inline for a change in one checkout that's needed now, or when no enabled automation matches or Upkeep is unavailable. The `upkeep` skill covers queuing.
+With Upkeep, queue the matching automation for a review sweep across repositories or a routine catch-up: find it with `upkeep_automations_list({ enabled: true })` (ID, title or tags), then use `upkeep_runs_queue` (`fired: { _tag: "ByHand", by: "session" }`, no `repo` for every repository) or `upkeep run <id>`, and check for `Queued`, `Merged` or `Refused`. Review inline for a change in one checkout that's needed now, or when no enabled automation matches or Upkeep is unavailable. The `upkeep` skill covers queuing.
 
 ## Review
 
